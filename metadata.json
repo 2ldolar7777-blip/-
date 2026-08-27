@@ -1,0 +1,6 @@
+{
+  "name": "Saqr Autonomous AI Agent",
+  "description": "Next-Generation Extensible Local AI Agent & Jarvis-Class Operating Core with Micro-Kernel Architecture, Voice Engine, Dynamic Skills, RAG Memory, and System Automation.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
